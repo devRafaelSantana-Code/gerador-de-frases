@@ -14,6 +14,16 @@ Desenvolvido com base nos desafios práticos da plataforma Sujeito Programador, 
 
 A aplicação foi desenvolvida com React, utilizando gerenciamento de estado, manipulação de arrays, renderização condicional e recursos nativos do navegador para proporcionar uma experiência simples, dinâmica e intuitiva.
 
+## 🌐 Demonstração
+
+Acesse a aplicação publicada na Vercel:
+
+<p align="center">
+  <a href="https://gerador-de-frases-ecru.vercel.app/">
+    <img src="https://img.shields.io/badge/Acessar%20Projeto-Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Acessar projeto na Vercel">
+  </a>
+</p>
+
 ## 🚀 Funcionalidades
 
 - **Categorias de frases:** navegação entre Motivação, Humor Técnico e Bem-Estar.
